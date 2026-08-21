@@ -1,0 +1,12 @@
+{
+  "name": "adpilot-fullstack-integrated",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "backend": "npm --prefix backend start",
+    "frontend": "npm --prefix frontend run dev",
+    "frontend:integrated": "node frontend/node_modules/vite/bin/vite.js --config integration/vite.config.js",
+    "build": "node frontend/node_modules/vite/bin/vite.js build --config integration/vite.config.js",
+    "check:backend": "node --check backend/src/server.js && node --check backend/src/controllers/campaignController.js && node --check backend/src/controllers/coachController.js && node --check backend/src/services/geminiService.js && node --check backend/src/services/coachService.js && node --check backend/src/routes/campaignRoutes.js && node --check backend/src/routes/coachRoutes.js && node --check backend/src/utils/validators.js"
+  }
+}
